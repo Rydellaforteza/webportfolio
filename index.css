@@ -1,0 +1,61 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #765C3D;
+    background-color: #fff;
+}
+
+nav
+{
+	background: #5a5f73 !important;
+}
+
+nav a
+{
+	font-family: Montserrat;
+	font-weight: 500;
+	font-style: Medium;
+	font-size: 18px;
+	line-height: 100%;
+
+	color: #F2D2AE !important;
+}
+
+#landing {
+
+	background: #E2D2C9;
+}
+
+
+ #landing-about-me {
+
+font-family: Montserrat;
+font-weight: 200;
+font-style: Regular;
+font-size: 14px;
+letter-spacing: 0%;
+
+
+ color: #765C3D !important;
+;
+
+ }
+
+ #project {
+    background-color: #EEE0D2; 
+    padding: 60px 0;
+
+}
+
+
+footer {
+
+    background: #5a5f73 !important;
+    color: #F2D2AE;
+    text-align: center;
+}

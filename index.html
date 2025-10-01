@@ -18,16 +18,16 @@
 </head>
 <body>
 
-	<nav class="navbar navbar-expand-lg navbar-light sticky-top text-align-center">
+	<nav class="navbar navbar-expand-lg navbar-light sticky-top">
 		  	<div class="container-fluid">
-		    	<a class="navbar-brand" href="#" id="logo"><img src="./images/logo.jpg" width="40" height="40"></a>
+		    	<a class="navbar-brand" href="#" id="logo"><img src="./images/logo.jpg"></a>
 		    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
 		      	<span class="navbar-toggler-icon"></span>
 		    	</button>
-		    	<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+		    	<div class="collapse navbar-collapse" id="navbarNav">
 		      		<div class="navbar-nav ms-auto text-center">
 				        <a class="nav-link active" aria-current="page" href="#landing">Home</a>
-				        <a class="nav-link" href="#project">My Projects</a>
+				        <a class="nav-link" href="#projects">My Projects</a>
 				        <a class="nav-link" href="#tools">Tools</a>
 				        <a class="nav-link" href="#contact">Contact</a>
 				    </div>
@@ -37,12 +37,12 @@
 
 
 		
-		<div class="container-fluid vh-100 d-flex align-items-center" id="landing">
-				<div class="row w-100 align-items-center" >
-					<div id="landing-img-col" class="col-12 col-md-6 py-5 d-flex-row-reverse">
-						<img src="./images/rydel.jpg" class="img-fluid  rounded-circle mx-5" style="max-width:300px;">
+		<div class="container vh-100 d-flex align-items-center" id="landing">
+				<div class="row w-100 align-items-center g-4" >
+					<div id="landing-img-col" class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+						<img src="./images/rydel.jpg" class="img-fluid  rounded-circle landing-img">
 					</div>	
-				<div id="landing-about-me" class="col-12 col-md-6 py-5">
+				<div id="landing-about-me" class="col-12 col-md-6">
 					<h1>Rydel Ann Laforteza</h1>
 						<h5>Full Stack Developer</h5>
 						<p>I am a Full Stack Developer with a strong passion for teamwork, continuous learning, and creating meaningful solutions. My journey began as a varsity volleyball athlete, where I developed the discipline, resilience, and dedication that continue to guide my professional life today. </p>
@@ -53,12 +53,12 @@
 		</div>
 
 
-		<section id="project">
+		<section id="projects">
 		  <div class="container py-5">
 		    <h2 class="text-center mb-5">My Projects</h2>
 		    
 		    <div class="row justify-content-center g-4">
-		      <!-- Card 1 -->
+		   
 		      <div class="col-md-4">
 		        <div class="card h-100 shadow-sm rounded">
 		          <img src="./images/api.jpg.webp" class="card-img-top img-fluid">
@@ -161,13 +161,13 @@
 			  <h2 class="text-center mt-5 mb-5">Tools</h2>
 
 			  <div class="col-md-4 col-lg-3 mb-4">
-			      <div class="card h-100 bg-white text-dark rounded border border-transparent">
+			      <div class="card h-100 bg-white text-dark rounded border-0">
 			        <h4 class="text-center mt-3">Front End</h4>
 			        <div class="row row-cols-2 g-3 text-center p-3">
-			          <div><img src="./images/html.png" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
-			          <div><img src="./images/css.png" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
-			          <div><img src="./images/bootstrap.png" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
-			          <div><img src="./images/js.png" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
+			          <div><img src="./images/html.png" class="img-fluid mx-auto"></div>
+			          <div><img src="./images/css.png" class="img-fluid mx-auto"></div>
+			          <div><img src="./images/bootstrap.png" class="img-fluid mx-auto"></div>
+			          <div><img src="./images/js.png" class="img-fluid mx-auto"></div>
 			        </div>
 			      </div>
 			    </div>
@@ -177,8 +177,8 @@
 			      <div class="card h-100 bg-white text-dark rounded border border-transparent">
 			        <h4 class="text-center mt-3">Other Tools</h4>
 			        <div class="row row-cols-2 g-3 text-center p-3">
-			          <div><img src="./images/sublime.webp" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
-			          <div><img src="./images/gitlab.jpg" class="img-fluid mx-auto" style="width:80px; height:80px;"></div>
+			          <div><img src="./images/sublime.webp" class="img-fluid mx-auto"></div>
+			          <div><img src="./images/gitlab.jpg" class="img-fluid mx-auto"></div>
 			          
 			     	 </div>
 			      </div>
@@ -189,12 +189,7 @@
 			      <div class="row justify-content-center align-items-center">
 					<div class="col-md-6 mb-4">
 			          <iframe 
-			            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.4100410550705!2d121.0411029757416!3d14.63265027628985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b7f5db7f5e3f%3A0xe15d2d6a4453ed00!2sZuitt%20QC!5e0!3m2!1sen!2sph!4v1759134365240!5m2!1sen!2sph" 
-			            width="100%" 
-			            height="350" 
-			            style="border:0; border-radius:10px;" 
-			            allowfullscreen="" 
-			            loading="lazy">
+			            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.4100410550705!2d121.0411029757416!3d14.63265027628985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b7f5db7f5e3f%3A0xe15d2d6a4453ed00!2sZuitt%20QC!5e0!3m2!1sen!2sph!4v1759134365240!5m2!1sen!2sph" class="map-frame" allowfullscreen="" loading="lazy">
 			          </iframe>
 			        </div>
 
@@ -211,10 +206,10 @@
 			              <textarea class="form-control" id="message" rows="5" placeholder="Message" required></textarea>
 			            </div>
 			            <div class="d-flex justify-content-between align-items-center">
-			            	<div>
-			            	<a href="https://www.linkedin.com/in/rydel-ann-laforteza-3889b9384/" target="_blank"><img src="./images/LinkedIn.png" width="20" height="20"></a>
-			            	<a href="https://gitlab.com/users/sign_in/?utm_medium=cpc&utm_source=google&utm_campaign=eg_global_dmp_x_x_en_sitelinks&utm_content=sitelinks_sign-in_x_x&&utm_term=gitlab&_bt=656315922370&_bk=gitlab&_bm=e&_bn=g&_bg=148481441276&gad_source=1&gad_campaignid=20029282011&gbraid=0AAAAADcJCbdHXNuAlr0V2VvCaYAwAtSqb&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUNikAi1zfn0An7YP2ESgisvFh8GO3wfYpRMbI8x3bgakV_jHsNxAdhoCu6EQAvD_BwE" target="_blank"><img src="./images/gitlab.jpg" width="30" height="30"></a>
-			            	<a href="https://github.com/login"><img src="./images/github.png" width="30" height="30"></a>
+			            	<div class="social-links">
+			            	<a href="https://www.linkedin.com/in/rydel-ann-laforteza-3889b9384/" target="_blank"><img src="./images/LinkedIn.png"></a>
+			            	<a href="https://gitlab.com/users/sign_in/?utm_medium=cpc&utm_source=google&utm_campaign=eg_global_dmp_x_x_en_sitelinks&utm_content=sitelinks_sign-in_x_x&&utm_term=gitlab&_bt=656315922370&_bk=gitlab&_bm=e&_bn=g&_bg=148481441276&gad_source=1&gad_campaignid=20029282011&gbraid=0AAAAADcJCbeafD6B_BX1JnslIhCQu0BuA&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUAgG4Et1MB7DW6wi0Pka3YIDjY5A_WRlNFMx7IpfyXPBc3P3EK-PAhoCJTsQAvD_BwE" target="_blank"><img src="./images/gitlab.jpg"></a>
+			            	<a href="https://github.com/login" target="_blank"><img src="./images/github.png"></a>
 			            	</div>
 
 			            <button type="submit" class="btn btn-primary rounded-pill px-4">Submit</button>
